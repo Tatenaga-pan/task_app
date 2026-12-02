@@ -6,7 +6,7 @@ LINE_PUSH_URL = "https://api.line.biz/v2/bot/message/push"
 
 
 def send_line_message(text: str) -> bool:
-    """LINE Messaging API を使ってテキストメッセージを送信する"""
+    """LINEにメッセージ送信"""
     token = getattr(settings, "LINE_CHANNEL_ACCESS_TOKEN", "")
     user_id = getattr(settings, "LINE_USER_ID", "")
 

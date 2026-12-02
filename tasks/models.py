@@ -8,7 +8,7 @@ class Task(models.Model):
     due_date = models.DateTimeField()                
     interest_level = models.IntegerField(default=2)  
 
-    # 自由記述のメモ欄を追加
+    
     memo = models.TextField(blank=True, null=True)
     completed = models.BooleanField(default=False)     
     created_at = models.DateTimeField(auto_now_add=True)

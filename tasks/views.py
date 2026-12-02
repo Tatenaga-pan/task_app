@@ -5,13 +5,13 @@ from .models import Task
 
 @login_required
 def task_list(request):
-    # 未完了のタスクだけを取得
+    # 未完了タスク取得
     tasks = Task.objects.filter(user=request.user, completed=False).order_by('due_date')
     return render(request, 'tasks/index.html', {'tasks': tasks})
 
 @login_required
 def completed_task_list(request):
-    # 完了済みのタスクだけを取得
+    # 完了済のタスク取得
     tasks = Task.objects.filter(user=request.user, completed=True).order_by('-due_date')
     return render(request, 'tasks/completed.html', {'tasks': tasks})
 
