@@ -30,13 +30,13 @@
     <div class="container">
         <h1>就活スケジュール管理</h1>
 
-        <!-- タブメニュー -->
+        <--! タブメニュー -->
         <div class="nav-tabs">
             <a href="{% url 'task_list' %}" class="active">進行中の予定</a>
             <a href="{% url 'completed_task_list' %}">終了・完了した企業</a>
         </div>
 
-        <!-- 新規追加フォーム -->
+        <--! 新規追加フォーム -->
         <form action="{% url 'add_task' %}" method="POST" class="form-group">
             {% csrf_token %}
             <div class="form-row">

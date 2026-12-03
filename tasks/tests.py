@@ -8,7 +8,7 @@ from django.test import TestCase
 from django.utils import timezone
 from tasks.models import Task
 
-'''
+
 class DueReminderCommandTests(TestCase):
     def setUp(self):
         self.user = User.objects.create_user(username="tester", password="password123")
@@ -68,4 +68,4 @@ class DueReminderCommandTests(TestCase):
         self.assertEqual(mock_send.call_count, 1)
         self.assertFalse(task.reminded)
 
-        '''
+        
